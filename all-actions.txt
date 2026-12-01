@@ -7171,6 +7171,7 @@ drs:NotifyConsistencyAttainedForDrs
 drs:NotifyReplicationServerAuthenticationForDrs
 drs:NotifyVolumeEventForDrs
 drs:PutLaunchAction
+drs:RebindSourceServer
 drs:ReorderRecoveryPlanSteps
 drs:RetryDataReplication
 drs:RetryRecoveryPlanExecutionStep
