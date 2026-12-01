@@ -2692,6 +2692,7 @@ bedrock-agentcore:PassCapacityProvider
 bedrock-agentcore:ProcessPayment
 bedrock-agentcore:PutResourcePolicy
 bedrock-agentcore:PutSystemLogEvents
+bedrock-agentcore:QuarantineAgentRuntime
 bedrock-agentcore:ResetTokenVaultKeyMaterial
 bedrock-agentcore:RetrieveMemoryRecords
 bedrock-agentcore:RotatePaymentConnectorCredentials
@@ -2712,6 +2713,7 @@ bedrock-agentcore:StopRuntimeSession
 bedrock-agentcore:SubmitRegistryRecordForApproval
 bedrock-agentcore:SynchronizeGatewayTargets
 bedrock-agentcore:TagResource
+bedrock-agentcore:UnquarantineAgentRuntime
 bedrock-agentcore:UntagResource
 bedrock-agentcore:UpdateABTest
 bedrock-agentcore:UpdateAgentInsight
