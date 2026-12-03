@@ -357,6 +357,7 @@ aidevops:BatchCreateAccessProfileAssignment
 aidevops:BatchDeleteAccessProfileAssignment
 aidevops:BatchDeleteAccessProfileEntitlement
 aidevops:BatchPutAccessProfileEntitlement
+aidevops:CompleteUserAssociation
 aidevops:CreateAccessProfile
 aidevops:CreateAccessToken
 aidevops:CreateAgentSpace
@@ -375,6 +376,7 @@ aidevops:DeleteAssetFile
 aidevops:DeleteKnowledgeItem
 aidevops:DeletePrivateConnection
 aidevops:DeleteTrigger
+aidevops:DeleteUserAssociation
 aidevops:DeregisterService
 aidevops:DescribePrivateConnection
 aidevops:DescribeServices
@@ -402,7 +404,10 @@ aidevops:GetPlan
 aidevops:GetRecommendation
 aidevops:GetService
 aidevops:GetTrigger
+aidevops:GetUserAssociation
 aidevops:InitiateChatForCase
+aidevops:InitiateServiceRegistration
+aidevops:InitiateUserAssociation
 aidevops:ListAccessProfileAssignments
 aidevops:ListAccessProfileEntitlements
 aidevops:ListAccessProfiles
@@ -431,6 +436,7 @@ aidevops:ListRecommendations
 aidevops:ListServices
 aidevops:ListTagsForResource
 aidevops:ListTriggers
+aidevops:ListUserAssociations
 aidevops:ListWebhooks
 aidevops:RegisterService
 aidevops:RevokeAccessToken
@@ -456,6 +462,7 @@ aidevops:UpdateOperatorAppIdpConfig
 aidevops:UpdatePrivateConnectionCertificate
 aidevops:UpdateRecommendation
 aidevops:UpdateTrigger
+aidevops:UpdateUserAssociation
 aidevops:ValidateAwsAssociations
 aiops:CreateInvestigation
 aiops:CreateInvestigationEvent
