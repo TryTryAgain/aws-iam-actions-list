@@ -16735,6 +16735,7 @@ profile:BatchGetProfile
 profile:CreateCalculatedAttributeDefinition
 profile:CreateDomain
 profile:CreateDomainLayout
+profile:CreateDomainReplicaDefinition
 profile:CreateEventStream
 profile:CreateEventTrigger
 profile:CreateIntegrationWorkflow
@@ -16773,6 +16774,7 @@ profile:GetCalculatedAttributeForProfile
 profile:GetDomain
 profile:GetDomainLayout
 profile:GetDomainObjectType
+profile:GetDomainReplicaDefinition
 profile:GetEventStream
 profile:GetEventTrigger
 profile:GetIdentityResolutionJob
@@ -16806,6 +16808,7 @@ profile:ListCalculatedAttributesForProfile
 profile:ListDomainLayouts
 profile:ListDomainObjectTypes
 profile:ListDomainObjects
+profile:ListDomainReplicaDefinitions
 profile:ListDomains
 profile:ListEventStreams
 profile:ListEventTriggers
@@ -16846,6 +16849,7 @@ profile:UntagResource
 profile:UpdateCalculatedAttributeDefinition
 profile:UpdateDomain
 profile:UpdateDomainLayout
+profile:UpdateDomainReplicaDefinition
 profile:UpdateEventTrigger
 profile:UpdateProfile
 profile:UpdateRecommender
@@ -23019,6 +23023,7 @@ wellarchitected:GetReviewTemplateAnswer
 wellarchitected:GetReviewTemplateLensReview
 wellarchitected:GetWorkload
 wellarchitected:ImportLens
+wellarchitected:ListAgentContextSuggestions
 wellarchitected:ListAgentContexts
 wellarchitected:ListAgentGoals
 wellarchitected:ListAgentOrganizationalReports
