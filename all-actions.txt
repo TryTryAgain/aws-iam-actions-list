@@ -2069,6 +2069,7 @@ aws-marketplace:ListTaxComplianceProfiles
 aws-marketplace:ListVerificationEvidence
 aws-marketplace:ListVerifications
 aws-marketplace:MeterUsage
+aws-marketplace:PreparePunchoutOrder
 aws-marketplace:PutDeploymentParameter
 aws-marketplace:PutProcurementSystemConfiguration
 aws-marketplace:PutResourcePolicy
@@ -2078,6 +2079,7 @@ aws-marketplace:RejectAgreementApprovalRequest
 aws-marketplace:RejectAgreementCancellationRequest
 aws-marketplace:RejectAgreementPaymentRequest
 aws-marketplace:ResolveCustomer
+aws-marketplace:ResolvePunchoutConnection
 aws-marketplace:SearchAgreements
 aws-marketplace:SearchFacets
 aws-marketplace:SearchListings
@@ -16273,6 +16275,7 @@ partnercentral:GetAwsOpportunitySummary
 partnercentral:GetBenefit
 partnercentral:GetBenefitAllocation
 partnercentral:GetBenefitApplication
+partnercentral:GetBenefitQualification
 partnercentral:GetBusinessPlan
 partnercentral:GetBusinessPlanAttachment
 partnercentral:GetBusinessPlanAttachmentImportTask
