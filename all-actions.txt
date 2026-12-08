@@ -13712,6 +13712,8 @@ lightsail:UpdateRelationalDatabase
 lightsail:UpdateRelationalDatabaseParameters
 logs:AssociateKmsKey
 logs:AssociateSourceToS3TableIntegration
+logs:BatchDeleteAccountUsageLimit
+logs:BatchPutAccountUsageLimit
 logs:CallWithBearerToken
 logs:CancelExportTask
 logs:CancelImportTask
@@ -13790,6 +13792,7 @@ logs:GetTransformer
 logs:IntegrateWithDataset
 logs:IntegrateWithS3Table
 logs:Link
+logs:ListAccountUsageLimits
 logs:ListAggregateLogGroupSummaries
 logs:ListAnomalies
 logs:ListEntitiesForLogGroup
