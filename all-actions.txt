@@ -11672,6 +11672,7 @@ invoicing:CreateInvoiceUnit
 invoicing:CreateProcurementPortalPreference
 invoicing:DeleteInvoiceUnit
 invoicing:DeleteProcurementPortalPreference
+invoicing:GetEinvoiceDocument
 invoicing:GetInvoiceCorrection
 invoicing:GetInvoiceEmailDeliveryPreferences
 invoicing:GetInvoicePDF
