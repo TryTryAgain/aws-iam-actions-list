@@ -13224,6 +13224,7 @@ lambda:CreateCodeSigningConfig
 lambda:CreateEventSourceMapping
 lambda:CreateFunction
 lambda:CreateFunctionUrlConfig
+lambda:CreateLayer
 lambda:CreateMicrovmAuthToken
 lambda:CreateMicrovmImage
 lambda:CreateMicrovmShellAuthToken
@@ -13244,6 +13245,7 @@ lambda:DeleteFunctionCodeSigningConfig
 lambda:DeleteFunctionConcurrency
 lambda:DeleteFunctionEventInvokeConfig
 lambda:DeleteFunctionUrlConfig
+lambda:DeleteLayer
 lambda:DeleteLayerVersion
 lambda:DeleteMicrovmImage
 lambda:DeleteMicrovmImageVersion
@@ -13274,6 +13276,7 @@ lambda:GetFunctionEventInvokeConfig
 lambda:GetFunctionRecursionConfig
 lambda:GetFunctionScalingConfig
 lambda:GetFunctionUrlConfig
+lambda:GetLayer
 lambda:GetLayerVersion
 lambda:GetLayerVersionPolicy
 lambda:GetMicrovm
@@ -13361,6 +13364,7 @@ lambda:UpdateFunctionCodeSigningConfig
 lambda:UpdateFunctionConfiguration
 lambda:UpdateFunctionEventInvokeConfig
 lambda:UpdateFunctionUrlConfig
+lambda:UpdateLayer
 lambda:UpdateMicrovmImage
 lambda:UpdateMicrovmImageVersion
 lambda:UpdateNetworkConnector
