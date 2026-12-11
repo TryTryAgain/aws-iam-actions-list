@@ -7580,6 +7580,7 @@ ds:VerifyTrust
 dsql:AddPeerCluster
 dsql:AllowVendedLogDeliveryForResource
 dsql:CreateCluster
+dsql:CreateClusterFromSource
 dsql:CreateStream
 dsql:DbConnect
 dsql:DbConnectAdmin
@@ -7607,6 +7608,7 @@ dsql:StopRestoreJob
 dsql:TagResource
 dsql:UntagResource
 dsql:UpdateCluster
+dsql:UpdateClusterRecoveryConfiguration
 dsql:UpdateStream
 dynamodb:AssociateTableReplica
 dynamodb:BatchGetItem
