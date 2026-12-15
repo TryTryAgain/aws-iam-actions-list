@@ -12322,6 +12322,7 @@ iotsitewise:DeleteDashboard
 iotsitewise:DeleteDataset
 iotsitewise:DeleteGateway
 iotsitewise:DeletePipeline
+iotsitewise:DeletePipelineExecutionArtifacts
 iotsitewise:DeletePortal
 iotsitewise:DeleteProject
 iotsitewise:DeleteTask
@@ -12410,6 +12411,7 @@ iotsitewise:PutAssetModelInterfaceRelationship
 iotsitewise:PutDefaultEncryptionConfiguration
 iotsitewise:PutLoggingOptions
 iotsitewise:PutStorageConfiguration
+iotsitewise:RedrivePipelineExecution
 iotsitewise:StartPipelineExecution
 iotsitewise:StartQuery
 iotsitewise:StartSearch
@@ -16035,6 +16037,7 @@ omics:UpdateVariantStore
 omics:UpdateWorkflow
 omics:UpdateWorkflowVersion
 omics:UploadReadSetPart
+omics:UseConfiguration
 one:CreateDeviceActivationQrCode
 one:CreateDeviceConfigurationTemplate
 one:CreateDeviceInstance
