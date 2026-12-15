@@ -2047,6 +2047,8 @@ aws-marketplace:GetListing
 aws-marketplace:GetOffer
 aws-marketplace:GetOfferSet
 aws-marketplace:GetOfferTerms
+aws-marketplace:GetPrincipalOffer
+aws-marketplace:GetPrincipalOfferTerms
 aws-marketplace:GetProduct
 aws-marketplace:GetResourcePolicy
 aws-marketplace:GetSellerDashboard
