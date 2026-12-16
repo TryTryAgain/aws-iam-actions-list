@@ -22834,6 +22834,7 @@ user-subscriptions:ListApplicationClaims
 user-subscriptions:ListClaimAddOns
 user-subscriptions:ListClaims
 user-subscriptions:ListEntitlements
+user-subscriptions:ListSeatAssignments
 user-subscriptions:ListUsageLimits
 user-subscriptions:ListUsagesAndLimits
 user-subscriptions:ListUserSubscriptions
