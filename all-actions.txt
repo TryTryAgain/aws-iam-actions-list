@@ -5242,6 +5242,7 @@ codewhisperer:ListCustomizationVersions
 codewhisperer:ListCustomizations
 codewhisperer:ListProfiles
 codewhisperer:ListTagsForResource
+codewhisperer:StartEnterpriseManagementOptIn
 codewhisperer:TagResource
 codewhisperer:TestOtelConnection
 codewhisperer:UntagResource
