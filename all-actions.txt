@@ -3228,15 +3228,21 @@ billing:GetBillingViewData
 billing:GetContractInformation
 billing:GetCreditAllocationHistory
 billing:GetCredits
+billing:GetCumulativeTracking
 billing:GetEnterpriseSupportChargeSummary
 billing:GetEnterpriseSupportContractDetails
+billing:GetForecastTracking
 billing:GetIAMAccessPreference
+billing:GetMonthlyTracking
+billing:GetPayerTracking
 billing:GetResourcePolicy
 billing:GetSellerOfRecord
+billing:ListAccountContractMappings
 billing:ListBillingViewSegments
 billing:ListBillingViews
 billing:ListBusinessSupportAccountCharges
 billing:ListBusinessSupportSubscriptionHistory
+billing:ListContractClins
 billing:ListContracts
 billing:ListContractualInvestmentAttestations
 billing:ListContractualInvestmentSummaries
@@ -14722,6 +14728,7 @@ mediatailor:CreateSourceLocation
 mediatailor:CreateVodSource
 mediatailor:DeleteChannel
 mediatailor:DeleteChannelPolicy
+mediatailor:DeleteFunction
 mediatailor:DeleteLiveSource
 mediatailor:DeletePlaybackConfiguration
 mediatailor:DeletePrefetchSchedule
@@ -14735,10 +14742,12 @@ mediatailor:DescribeSourceLocation
 mediatailor:DescribeVodSource
 mediatailor:GetChannelPolicy
 mediatailor:GetChannelSchedule
+mediatailor:GetFunction
 mediatailor:GetPlaybackConfiguration
 mediatailor:GetPrefetchSchedule
 mediatailor:ListAlerts
 mediatailor:ListChannels
+mediatailor:ListFunctions
 mediatailor:ListLiveSources
 mediatailor:ListPlaybackConfigurations
 mediatailor:ListPrefetchSchedules
@@ -14746,6 +14755,7 @@ mediatailor:ListSourceLocations
 mediatailor:ListTagsForResource
 mediatailor:ListVodSources
 mediatailor:PutChannelPolicy
+mediatailor:PutFunction
 mediatailor:PutPlaybackConfiguration
 mediatailor:StartChannel
 mediatailor:StopChannel
@@ -20846,6 +20856,7 @@ ses:CreateContactList
 ses:CreateCustomVerificationEmailTemplate
 ses:CreateDedicatedIpPool
 ses:CreateDeliverabilityTestReport
+ses:CreateDnsSetupUrl
 ses:CreateEmailIdentity
 ses:CreateEmailIdentityPolicy
 ses:CreateEmailTemplate
@@ -20927,6 +20938,7 @@ ses:GetEmailIdentity
 ses:GetEmailIdentityPolicies
 ses:GetEmailTemplate
 ses:GetExportJob
+ses:GetHealth
 ses:GetIdentityDkimAttributes
 ses:GetIdentityMailFromDomainAttributes
 ses:GetIdentityNotificationAttributes
@@ -20937,6 +20949,7 @@ ses:GetIngressPoint
 ses:GetMemberOfAddressList
 ses:GetMessageInsights
 ses:GetMultiRegionEndpoint
+ses:GetRecommendation
 ses:GetRelay
 ses:GetReputationEntity
 ses:GetRuleSet
@@ -20972,6 +20985,7 @@ ses:ListMembersOfAddressList
 ses:ListMultiRegionEndpoints
 ses:ListReceiptFilters
 ses:ListReceiptRuleSets
+ses:ListRecommendationEvents
 ses:ListRecommendations
 ses:ListRelays
 ses:ListReputationEntities
@@ -21051,6 +21065,7 @@ ses:UpdateEmailIdentityPolicy
 ses:UpdateEmailTemplate
 ses:UpdateIngressPoint
 ses:UpdateReceiptRule
+ses:UpdateRecommendation
 ses:UpdateRelay
 ses:UpdateReputationEntityCustomerManagedStatus
 ses:UpdateReputationEntityPolicy
