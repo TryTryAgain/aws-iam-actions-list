@@ -20501,6 +20501,8 @@ securityhub:CreateConnectorV2
 securityhub:CreateFindingAggregator
 securityhub:CreateInsight
 securityhub:CreateMembers
+securityhub:CreateProviderDeployment
+securityhub:CreateProviderTenant
 securityhub:CreateTicketV2
 securityhub:DeclineInvitations
 securityhub:DeleteActionTarget
@@ -20513,6 +20515,8 @@ securityhub:DeleteFindingAggregator
 securityhub:DeleteInsight
 securityhub:DeleteInvitations
 securityhub:DeleteMembers
+securityhub:DeleteProviderDeployment
+securityhub:DeleteProviderTenant
 securityhub:DescribeActionTargets
 securityhub:DescribeHub
 securityhub:DescribeOrganizationConfiguration
@@ -20560,6 +20564,8 @@ securityhub:GetInsights
 securityhub:GetInvitationsCount
 securityhub:GetMasterAccount
 securityhub:GetMembers
+securityhub:GetProviderDeployment
+securityhub:GetProviderTenant
 securityhub:GetRecommendedPolicyV2
 securityhub:GetRemediationsV2
 securityhub:GetResourcesStatisticsV2
@@ -20589,15 +20595,19 @@ securityhub:ListFreeTrialStatusesV2
 securityhub:ListInvitations
 securityhub:ListMembers
 securityhub:ListOrganizationAdminAccounts
+securityhub:ListProviderDeployments
+securityhub:ListProviderTenants
 securityhub:ListSecurityControlDefinitions
 securityhub:ListStandardsControlAssociations
 securityhub:ListTagsForResource
 securityhub:PutCSPMOrganizationsImportStatus
+securityhub:PutProviderParameters
 securityhub:SendFindingEvents
 securityhub:SendInsightEvents
 securityhub:StartConfigurationPolicyAssociation
 securityhub:StartConfigurationPolicyDisassociation
 securityhub:StartExportJobV2
+securityhub:StartProviderDeployment
 securityhub:TagResource
 securityhub:UntagResource
 securityhub:UpdateActionTarget
@@ -20610,6 +20620,8 @@ securityhub:UpdateFindingAggregator
 securityhub:UpdateFindings
 securityhub:UpdateInsight
 securityhub:UpdateOrganizationConfiguration
+securityhub:UpdateProviderDeployment
+securityhub:UpdateProviderTenant
 securityhub:UpdateSecurityControl
 securityhub:UpdateSecurityHubConfiguration
 securityhub:UpdateSecurityHubV2
