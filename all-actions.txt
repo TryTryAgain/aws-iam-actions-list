@@ -11502,6 +11502,7 @@ iam:TagServerCertificate
 iam:TagUser
 iam:TagWorkloadIdentityProvider
 iam:TagWorkloadIdentityTemplate
+iam:TestRequestAuthorizationPolicies
 iam:UntagInstanceProfile
 iam:UntagMFADevice
 iam:UntagOpenIDConnectProvider
@@ -11833,6 +11834,7 @@ invoicing:GetInvoicePDF
 invoicing:GetInvoiceUnit
 invoicing:GetProcurementPortalPreference
 invoicing:ListInvoiceCorrections
+invoicing:ListInvoiceLineItems
 invoicing:ListInvoiceSummaries
 invoicing:ListInvoiceUnits
 invoicing:ListProcurementPortalPreferences
