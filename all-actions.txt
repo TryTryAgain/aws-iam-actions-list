@@ -11228,6 +11228,7 @@ healthlake:DescribeFHIRDatastore
 healthlake:DescribeFHIRExportJob
 healthlake:DescribeFHIRExportJobWithGet
 healthlake:DescribeFHIRImportJob
+healthlake:DescribeFHIRProviderMemberMatchJob
 healthlake:ExpandValueSetWithGet
 healthlake:ExpandValueSetWithPost
 healthlake:GenerateDocumentWithGet
@@ -11267,6 +11268,7 @@ healthlake:StartFHIRExportJob
 healthlake:StartFHIRExportJobWithGet
 healthlake:StartFHIRExportJobWithPost
 healthlake:StartFHIRImportJob
+healthlake:StartFHIRProviderMemberMatchJob
 healthlake:SubmitPreAuthClaim
 healthlake:TagResource
 healthlake:TransformData
