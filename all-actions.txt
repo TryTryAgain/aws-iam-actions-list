@@ -166,12 +166,14 @@ account-resolution-center:UpdateResolution
 account:AcceptPrimaryEmailUpdate
 account:CloseAccount
 account:DeleteAlternateContact
+account:DeleteMpaConfiguration
 account:DisableRegion
 account:EnableRegion
 account:GetAccountInformation
 account:GetAlternateContact
 account:GetContactInformation
 account:GetGovCloudAccountInformation
+account:GetMpaConfiguration
 account:GetPrimaryEmail
 account:GetPrimaryEmailUpdateStatus
 account:GetRegionOptStatus
@@ -179,6 +181,7 @@ account:ListRegions
 account:PutAccountName
 account:PutAlternateContact
 account:PutContactInformation
+account:PutMpaConfiguration
 account:ReopenAccount
 account:SendPhoneNumberVerification
 account:StartPrimaryEmailUpdate
@@ -5769,6 +5772,8 @@ connect:CancelTimeOff
 connect:ClaimPhoneNumber
 connect:CompleteAttachedFileUpload
 connect:CreateAgentStatus
+connect:CreateAnalyticsDashboard
+connect:CreateAnalyticsWidget
 connect:CreateAttachedFile
 connect:CreateAuthenticationProfile
 connect:CreateContact
@@ -5810,6 +5815,8 @@ connect:CreateVocabulary
 connect:CreateWorkspace
 connect:CreateWorkspacePage
 connect:DeactivateEvaluationForm
+connect:DeleteAnalyticsDashboard
+connect:DeleteAnalyticsWidget
 connect:DeleteAttachedFile
 connect:DeleteContactEvaluation
 connect:DeleteContactFlow
@@ -5848,6 +5855,8 @@ connect:DeleteWorkspace
 connect:DeleteWorkspaceMedia
 connect:DeleteWorkspacePage
 connect:DescribeAgentStatus
+connect:DescribeAnalyticsDashboard
+connect:DescribeAnalyticsWidget
 connect:DescribeAttachedFilesConfiguration
 connect:DescribeAuthenticationProfile
 connect:DescribeContact
@@ -5923,8 +5932,10 @@ connect:GetTrafficDistribution
 connect:ImportPhoneNumber
 connect:ImportWorkspaceMedia
 connect:ListAgentStatuses
+connect:ListAnalyticsDashboards
 connect:ListAnalyticsDataAssociations
 connect:ListAnalyticsDataLakeDataSets
+connect:ListAnalyticsWidgets
 connect:ListApprovedOrigins
 connect:ListAssociatedContacts
 connect:ListAttachedFilesConfigurations
@@ -6003,6 +6014,8 @@ connect:ReplicateInstance
 connect:ResumeContact
 connect:ResumeContactRecording
 connect:SearchAgentStatuses
+connect:SearchAnalyticsDashboards
+connect:SearchAnalyticsWidgets
 connect:SearchAvailablePhoneNumbers
 connect:SearchContactEvaluations
 connect:SearchContactFlowModules
@@ -6063,6 +6076,10 @@ connect:TransferContact
 connect:UntagContact
 connect:UntagResource
 connect:UpdateAgentStatus
+connect:UpdateAnalyticsDashboardContent
+connect:UpdateAnalyticsDashboardMetadata
+connect:UpdateAnalyticsWidgetContent
+connect:UpdateAnalyticsWidgetMetadata
 connect:UpdateAttachedFilesConfiguration
 connect:UpdateAuthenticationProfile
 connect:UpdateContact
@@ -6236,6 +6253,7 @@ continuum:GetCollectorDataAccessAuthorization
 continuum:GetEnvironment
 continuum:GetIntegration
 continuum:GetPackageDecision
+continuum:GetPentestEstimate
 continuum:GetResourcePolicy
 continuum:GetSupplyChainManagedPolicy
 continuum:GetSupplyChainPolicy
@@ -6268,11 +6286,14 @@ continuum:ListSupplyChainPolicyExceptions
 continuum:ListTagsForResource
 continuum:ListTargetDomains
 continuum:PutResourcePolicy
+continuum:ResumePentestJob
 continuum:StartIntegrationAuthorization
 continuum:StartPentestCodeRemediation
+continuum:StartPentestEstimationRun
 continuum:StartPentestJob
 continuum:StartPentestLoginValidationRun
 continuum:StartPentestThreatModelRun
+continuum:StopPentestEstimationRun
 continuum:StopPentestJob
 continuum:StopPentestThreatModelRun
 continuum:TagResource
